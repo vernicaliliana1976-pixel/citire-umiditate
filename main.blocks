@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="+e`%F}=oTCZkB*)HSoF+">list</variable><variable id="bj19%e;lNGh@m`31nsL}">reading</variable><variable id="q7@A.~F/FNTQ]V5|~0sx">uda</variable><variable id="Yw40q8Z(LN@Hb4WM~]E}">moisture</variable></variables><block type="device_forever" id="jsK8OnqbxJ1?5Z77`HOG" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id=";O=Va._S{F,^iV08HumT"><field name="VAR" id="Yw40q8Z(LN@Hb4WM~]E}">moisture</field><value name="VALUE"><shadow type="math_number" id="WjA+_CLs=zww:_))@:Gx"><field name="NUM">0</field></shadow><block type="device_get_analog_pin" id="W/[zVsJmVQt_l-9_X(Dp"><value name="name"><shadow type="analog_read_write_pin_shadow" id="Z4Q3y,MQS1.k9aX{g;WA"><field name="pin">AnalogReadWritePin.P1</field></shadow></value></block></value><next><block type="controls_if" id="x7w:wIQ*Cr,+[BZH+]P-"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="CoRH^JFW$ewFs$O7qY_-"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="fPk,NTntqIiP(ZDqf0#l"><field name="OP">LTE</field><value name="A"><shadow type="math_number" id="0Nmkj$|v?HDhr#GooMVK"><field name="NUM">0</field></shadow><block type="variables_get" id="u|)[o0LYA9g?qQu4O@=K"><field name="VAR" id="Yw40q8Z(LN@Hb4WM~]E}">moisture</field></block></value><value name="B"><shadow type="math_number" id="~Tc`Hdd]z*`-cN!%V!;r"><field name="NUM">300</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="tkLJ@)+cFc$L9{5wcS2k"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        # . . . #
+        `</field></block></statement><next><block type="controls_if" id="Jqm,%DOwJ%W,YUn(pOy|"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="JW?;{_8N$RHWPO2*f./P"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="E}Wb0HUj0kct0PV}8qIq"><field name="OP">LTE</field><value name="A"><shadow type="math_number" id="-`#n4Qj)9q;u:r{TlXE}"><field name="NUM">0</field></shadow><block type="variables_get" id="Cq2KWOgE^Zu63)m.9T}n"><field name="VAR" id="Yw40q8Z(LN@Hb4WM~]E}">moisture</field></block></value><value name="B"><shadow type="math_number" id="}=9o)H0FjwJ~CM#*Y7j:"><field name="NUM">600</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="5+Ma+NaldiIeAunu5w8q"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="RhuVko(vxH16}lBCREw{"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></statement><next><block type="device_pause" id="M5:(/~:`$7:V.mTIWs3~"><value name="pause"><shadow type="timePicker" id="t|q[KNY:g4q/H41O@A!$"><field name="ms">2500</field></shadow></value></block></next></block></next></block></next></block></statement></block><block type="variables_get" id="@+B`v]i!LNynNJz3ZPo%" disabled-reasons="pxt_automatic_disabled" x="-237" y="396"><field name="VAR" id="q7@A.~F/FNTQ]V5|~0sx">uda</field></block></xml>
